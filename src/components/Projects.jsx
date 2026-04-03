@@ -8,7 +8,7 @@ export default function Projects() {
         "Fully responsive design",
         "Clean and modern UI",
       ],
-      link: "https://github.com/shubham-adsul-dev?tab=repositories",
+      link: "https://github.com/shubham-adsul-dev/my-portfolio",
     },
   ];
 
